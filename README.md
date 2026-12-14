@@ -157,7 +157,7 @@ Expérimentation de méthodes d'apprentissage automatique automatisé pour :
 - Automatisation des processus métiers avec Power Apps et Power Automate.
 - Analyse des indicateurs de performance et du ROI.
 
-### Statisticien & Chargé d'Études Quantitatives
+### Statisticien 
 **Association Aurore – Paris, France**
 
 - Conception de plans d'échantillonnage.
@@ -204,7 +204,7 @@ Je suis ouvert aux opportunités professionnelles, aux collaborations et aux pro
 
 📧 **Email :** boubacardiedhiou02@gmail.com
 
-💼 **LinkedIn :** À compléter avec votre profil
+💼 **LinkedIn :** https://www.linkedin.com/in/boubacar-diedhiou-828a11274
 
 📍 **Localisation :** Strasbourg, France
 
